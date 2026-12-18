@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feria Ropa Viva | Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="logo" href="index.html">Feria Ropa Viva</a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="programa.html">Programa e inscripción</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    
+    <section class="presentacion">
+      <div class="presentacion-texto">
+        <p class="etiqueta">Moda independiente y circular</p>
+        <h1>Feria Ropa Viva</h1>
+        <p class="datos-feria">
+          <strong>Fecha:</strong> Sábado 26 y domingo 27 de diciembre de 2026<br>
+          <strong>Lugar:</strong> Patio Cultural Barranco, Jr. Domeyer 210, Lima
+        </p>
+        <p class="proposito">
+          Reunimos a emprendimientos independientes de ropa urbana para mostrar prendas locales, ofrecer talleres cortos y conectar directamente con el público.
+        </p>
+        <a href="programa.html" class="btn">Ver programa e inscribirme</a>
+      </div>
+
+      <div class="presentacion-imagen">
+        <img src="img/feria-portada.jpg" alt="Perchero con prendas independientes en la Feria Ropa Viva">
+      </div>
+    </section>
+
+    
+    <section class="seccion-bloque">
+      <h2>Emprendimientos y prendas destacadas</h2>
+      <div class="grid-emprendimientos">
+        <article class="tarjeta">
+          <img src="img/casaca-denim.jpg" alt="Casaca denim oversize de Denim Norte">
+          <div class="tarjeta-cuerpo">
+            <h3>Denim Norte</h3>
+            <p class="prenda-tag">Casaca denim oversize</p>
+            <p>Prenda única intervenida con parches bordados y tela recuperada. Precio ref.: S/ 120.</p>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/polera-pima.jpg" alt="Polera básica de algodón pima de Hilo Urbano">
+          <div class="tarjeta-cuerpo">
+            <h3>Hilo Urbano</h3>
+            <p class="prenda-tag">Polera algodón pima</p>
+            <p>Corte relajado en tonos neutros con estampado minimalista en pecho. Precio ref.: S/ 85.</p>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/pantalon-cargo.jpg" alt="Pantalón cargo recto de Trama Lima">
+          <div class="tarjeta-cuerpo">
+            <h3>Trama Lima</h3>
+            <p class="prenda-tag">Pantalón cargo recto</p>
+            <p>Dril ligero con bolsillos amplios, pensado para uso diario y cómodo. Precio ref.: S/ 110.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor">
+      <p>&copy; 2026 Feria Ropa Viva — Patio Cultural Barranco, Lima.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

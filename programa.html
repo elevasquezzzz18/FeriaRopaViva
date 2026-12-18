@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feria Ropa Viva | Programa e inscripción</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="logo" href="index.html">Feria Ropa Viva</a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="programa.html" aria-current="page">Programa e inscripción</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="encabezado-pagina">
+      <h1>Programa e inscripción</h1>
+      <p>Revisa los horarios de nuestras actividades gratuitas y completa el formulario para simular tu inscripción.</p>
+    </section>
+
+    <section class="seccion-bloque">
+      <h2>Horario de actividades</h2>
+      <table class="tabla-actividades">
+        <thead>
+          <tr>
+            <th>Actividad</th>
+            <th>Hora</th>
+            <th>Emprendimiento responsable</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Actividad">Taller de parches en casacas denim</td>
+            <td data-label="Hora">11:00 a. m.</td>
+            <td data-label="Responsable">Denim Norte</td>
+          </tr>
+          <tr>
+            <td data-label="Actividad">Estampado rápido en poleras de algodón</td>
+            <td data-label="Hora">2:00 p. m.</td>
+            <td data-label="Responsable">Hilo Urbano</td>
+          </tr>
+          <tr>
+            <td data-label="Actividad">Cómo combinar básicos en un look diario</td>
+            <td data-label="Hora">4:30 p. m.</td>
+            <td data-label="Responsable">Trama Lima</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="seccion-bloque">
+      <h2>Inscribirme en una actividad</h2>
+     
+      <form id="form-inscripcion" class="formulario">
+        <div class="campo">
+          <label for="nombre">Nombre completo *</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Ej. Luis Vásquez"
+            autocomplete="name"
+            minlength="2"
+            pattern=".*\S.*"
+            title="Ingresa tu nombre completo"
+            required
+          >
+        </div>
+
+        <div class="campo">
+          <label for="correo">Correo electrónico *</label>
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="nombre@correo.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="campo">
+          <label for="actividad">Actividad *</label>
+          <select id="actividad" name="actividad" required>
+            <option value="">Seleccione una actividad</option>
+            <option value="Taller de parches en casacas denim">Taller de parches en casacas denim</option>
+            <option value="Estampado rápido en poleras de algodón">Estampado rápido en poleras de algodón</option>
+            <option value="Cómo combinar básicos en un look diario">Cómo combinar básicos en un look diario</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Inscribirme</button>
+        <p id="mensaje-confirmacion" class="mensaje-exito" role="status" aria-live="polite" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor">
+      <p>&copy; 2026 Feria Ropa Viva — Patio Cultural Barranco, Lima.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
